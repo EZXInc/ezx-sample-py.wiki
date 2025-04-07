@@ -58,44 +58,7 @@ The server will return a [`SecurityDefinitionResponseApi`](./SecurityDefinitionR
 - If accepted, the response will include a `securityID`.  
   Use this `securityID` to submit tradable orders for the defined strategy.
 
+## 🧾 Full Field Reference
 
-## 🧾 Full SecurityDefinitionApi Class Structure
-
-To have access to the **full range of fields**, including optional values like date filters and descriptive text, use the `SecurityDefinitionRequestApi` class directly.
-
-This class inherits from `SecurityRequestInfo` and defines the `legList` as a block field containing `SecurityLegInfo` objects.
-
-### Top-Level Fields (`SecurityDefinitionRequestApi`)
-
-| Field                | Description |
-|---------------------|-------------|
-| `myID`              | Optional client-defined ID for the request |
-| `account`           | **Required** — Must match the active PartyRequest |
-| `securityReqID`     | Optional request ID to correlate with the response |
-| `manualOrderIndicator` | Optional indicator (0 or 1) |
-| `securityReqType`   | Optional integer indicating the request type (e.g., 3 = Request for Security definition) |
-| `securitySubType`   | **Required** — `"COMBO"` is the certified value for CME strategy definitions |
-| `startDate`         | Optional start date for filtering results (format: `YYYYMMDD`) |
-| `endDate`           | Optional end date (format: `YYYYMMDD`) |
-| `text`              | Optional free-text field |
-| `destination`       | **Required** — Exchange routing destination (e.g., `"CME_OPT"`) |
-| `legList`           | **Required** — A list of two or more `SecurityLegInfo` objects |
-
-### Leg Fields (`SecurityLegInfo`)
-
-Each leg in the `legList` describes one instrument in the strategy:
-
-| Field                | Description |
-|---------------------|-------------|
-| `securityID`        | **Required** — CME's iLink3 identifier for the option leg |
-| `side`              | **Required** — `1` for Buy, `2` for Sell |
-| `ratioQty`          | **Required** — Quantity multiplier relative to parent |
-| `symbol`            | Optional — Root symbol for clarity |
-| `price`             | Optional — Not typically required in definition requests |
-| `securityIDSource`  | Optional — Source of the `securityID`, if not default |
-| `optionDelta`       | Optional — Estimated delta value of the option leg |
-
-> ℹ️ Only include optional fields if required for your use case. CME typically needs just the required subset.
-
-
-
+For a full breakdown of the `SecurityDefinitionRequestApi` class — including optional fields and leg structure — see the  
+📄 [Full Message Structure](./SecurityDefinitionRequest-Full-Fields) page.
