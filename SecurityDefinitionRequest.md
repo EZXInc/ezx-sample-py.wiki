@@ -47,6 +47,16 @@ client.send_message(req)
 
 If you need to send more of the optional fields in your SecurityDefinitionRequest, see the section below.
 
+## 📬 Server Response
+
+The server will return a [`SecurityDefinitionResponseApi`](./SecurityDefinitionResponseApi) message with the exchange’s response.
+
+- Check the `state` field to determine whether the request was accepted:
+  - `"ACKED"` → Strategy was accepted by the exchange.
+  - `"REJT"` → The request was rejected.
+
+- If accepted, the response will include a `securityID`.  
+  Use this `securityID` to submit tradable orders for the defined strategy.
 
 
 ## 🧾 Full SecurityDefinitionApi Class Structure
