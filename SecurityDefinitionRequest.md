@@ -61,4 +61,4 @@ The server will return a [`SecurityDefinitionResponseApi`](./SecurityDefinitionR
 ## 🧾 Full Field Reference
 
 For a full breakdown of the `SecurityDefinitionRequestApi` class — including optional fields and leg structure — see the  
-📄 [Full Message Structure](./SecurityDefinitionRequest-Full-Fields) page.
+📄 [Full SecurityDefinitionRequestApi Message Structure](./SecurityDefinitionRequest-Full-Fields) page.
