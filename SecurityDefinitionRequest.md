@@ -1,4 +1,4 @@
-# 📄 SecurityDefinitionRequest (CME)
+# 📄 SecurityDefinitionRequest Api Notes (CME)
 
 This page explains how to create and send a `SecurityDefinitionRequestApi` message to CME using the EZX Python API.
 
