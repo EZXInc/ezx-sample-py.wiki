@@ -1,4 +1,4 @@
-# 📈 EZX Sample App Wiki
+# 📈 EZX Python API - Sample App Wiki
 
 Welcome to the documentation hub for the EZX Python Sample App and iServer API — your gateway to building electronic trading tools with the EZX iServer.
 
