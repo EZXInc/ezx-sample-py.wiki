@@ -17,7 +17,7 @@ Welcome to the documentation hub for the EZX Python Sample App and iServer API �
 ## 🧰 Utilities & Helpers
 
 - [Convenience Classes](./Convenience-Messages) – Easier constructors for common message types
-- [Custom Message Handlers](./Message-Handlers) – Capture and inspect responses
+- [Message Handlers](./Message-Handlers) – Capture and inspect responses
 - [Debugging Tips](./Debugging-Tools) – Troubleshooting tools for API interactions
 
 ---
