@@ -19,6 +19,7 @@ Welcome to the documentation hub for the EZX Python Sample App and iServer API �
 - [Convenience Classes](./Convenience-Messages) – Easier constructors for common message types
 - [Message Handlers](./Message-Handlers) – Capture and inspect responses
 - [Debugging Tips](./Debugging-Tools) – Troubleshooting tools for API interactions
+- [Simulator Docs](https://github.com/EZXInc/ezx-api-docs/wiki/EZX-Broker-Simulator) - How to run trading scenarios to test your app
 
 ---
 
