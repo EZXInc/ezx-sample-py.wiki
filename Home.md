@@ -21,6 +21,12 @@ Welcome to the documentation hub for the EZX Python Sample App and iServer API �
 - [Debugging Tips](./Debugging-Tools) – Troubleshooting tools for API interactions
 - [Simulator Docs](https://github.com/EZXInc/ezx-api-docs/wiki/EZX-Broker-Simulator) - How to run trading scenarios to test your app
 
+
+---
+
+🔗 **Looking for full API documentation?**  
+Visit the [EZX API Docs Wiki](https://github.com/EZXInc/ezx-api-docs/wiki) for simulator usage, cross-language notes, and more.
+
 ---
 
 This wiki is a work in progress. Feel free to open issues or PRs to improve it!
