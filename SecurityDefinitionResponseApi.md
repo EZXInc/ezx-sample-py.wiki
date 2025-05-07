@@ -11,16 +11,23 @@ This message is sent by the server in response to a `SecurityDefinitionRequestAp
 
 The `SecurityDefinitionResponseApi` class extends `SecurityRequestInfo`, and includes a list of `SecurityLegInfo` objects describing the legs of the instrument.
 
-### Top-Level Fields
+### 🧾 Full Fields
 
-| Field                | Description |
-|---------------------|-------------|
-| `seqNo`             | Sequence number of this response message |
-| `securityResponseID`| Optional ID from exchange or system correlating with the request |
-| `state`             | Optional status info (e.g., “APPROVED”, “REJECTED”) |
-| `currency`          | Currency code for the instrument (e.g., `USD`) |
-| `securityID`        | The assigned Security ID for the strategy instrument |
-| `account`           | Copied from the original request |
-| `securitySubType`   | Usually `"COMBO"` |
-| `destination`       | Destination to which the request was routed |
-| `legList`           | List of legs (`
+| Field | Type | Description |
+|-------|------|-------------|
+| `myID` | `str` | Unique ID assigned to the request |
+| `account` | `str` |  Account identifier |
+| `securityReqID` | `int` | Request ID for security definition |
+| `manualOrderIndicator` | `int` | Indicates if order was manually entered |
+| `securityReqType` | `int` | Type of security request |
+| `securitySubType` | `str` | Subtype for the security |
+| `startDate` | `str` | Optional start date for request range |
+| `endDate` | `str` | Optional end date for request range |
+| `text` | `str` | Free-form text for simulation or tagging |
+| `destination` | `str` | Target destination or broker |
+| `seqNo` | `int` | Sequence number assigned to this message |
+| `securityResponseID` | `int` | Unique ID for this security response |
+| `state` | `str` | Current state of the security definition process |
+| `currency` | `str` | Currency of the security |
+| `securityID` | `str` | Security identifier returned by the broker |
+| `legList` | `list[SecurityLegInfo]` | List of security legs returned |
