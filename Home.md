@@ -10,9 +10,10 @@ Welcome to the documentation hub for the EZX Python Sample App and iServer API �
 
 ## 📄 API Message Guides
 
-- [SecurityDefinitionRequest](./SecurityDefinitionRequest) – Create combo/spread strategy requests to CME
-- [MultiLeg Orders](./MultiLeg-Orders) – Construct and send complex option strategies
 - [Order Requests](./Order-Requests) – Send, replace, and cancel orders using the core messages
+- [MultiLeg Orders](./MultiLeg-Orders) – Construct and send complex option strategies
+- [SecurityDefinitionRequest](./SecurityDefinitionRequest) – Create combo/spread strategy requests to CME
+- [Request for Quote](./RequestForQuote-Messages) - Request market data/quotes from the venu
 
 ## 🧰 Utilities & Helpers
 
